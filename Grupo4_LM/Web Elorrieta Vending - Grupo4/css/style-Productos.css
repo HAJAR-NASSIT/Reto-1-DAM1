@@ -1,0 +1,360 @@
+/*============= Global & Body =================*/
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+body {
+    font-family: 'Poppins', sans-serif;
+    background-image: url(../img/fondo_primera_parte.png); /* Fondo de la página */
+    background-repeat: no-repeat; /* Evita que la imagen de fondo se repita */
+    background-size: cover; /* Asegura que la imagen cubra toda el área visible */
+    background-attachment: fixed; /* Fija la imagen de fondo al hacer scroll */
+    color: #333;
+    min-width: 320px;
+}
+.cuerpo p {
+    text-shadow: 0px 1px 3px rgba(255, 255, 255, 0.7); /* Mejora la legibilidad del texto */
+}
+
+/*==================================================*/
+/*           HEADER Y FOOTER UNIFICADOS             */
+/*==================================================*/
+.site-header {
+    background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url(../img/background-header.jpg); /* Imagen de fondo con superposición */
+    background-position: center;
+    background-size: cover;
+    color: aliceblue;
+    min-height: 70vh;
+    display: flex;
+    flex-direction: column;
+}
+.header-top {
+    display: flex;
+    justify-content: space-between; /* Distribuye espacio entre los elementos */
+    align-items: center;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 15px 20px;
+}
+.logo img {
+    width: 200px;
+    height: auto;
+}
+.navegacion ul {
+    display: flex;
+    gap: 30px; /* Espacio entre los elementos del menú */
+}
+.navegacion ul li a {
+    color: aliceblue;
+    font-weight: 500;
+    font-size: 1.1em;
+    transition: color 0.3s ease; /* Suaviza el cambio de color */
+}
+.navegacion a:hover {
+    color: #CE967B;
+}
+.header-content {
+    flex-grow: 1; /* Ocupa el espacio restante */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 90%;
+    max-width: 750px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+.header-content h1 {
+    font-size: 3.5em;
+    text-transform: uppercase; /* Transforma el texto a mayúsculas */
+    margin-bottom: 20px;
+}
+.header-content p {
+    font-size: 1.1em;
+    line-height: 1.6;
+    text-shadow: none;
+}
+.btn-1 {
+    display: inline-block;
+    padding: 12px 35px;
+    background-color: #CE967B;
+    color: aliceblue;
+    margin-top: 30px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+.btn-1:hover {
+    background-color: #ebad8d;
+}
+.site-footer {
+    background-image: linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.85)), url(../img/background_footer.jpg); /* Imagen de fondo con superposición */
+    background-size: cover;
+    padding: 50px 20px;
+    color: aliceblue;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.icones { 
+    display: flex; 
+    gap: 30px; 
+    margin-bottom: 20px; 
+}
+.icones img { 
+    width: 40px; 
+    transition: transform 0.3s ease-out; /* Suaviza la transformación al hacer hover */
+}
+.icones img:hover { 
+    transform: translateY(-5px); /* Efecto de elevación al pasar el cursor */
+}
+.menu ul { 
+    display: flex; 
+    justify-content: center; 
+    flex-wrap: wrap; 
+    gap: 25px; /* Espacio entre los elementos del menú */
+    margin-bottom: 30px; 
+}
+.menu ul li a { 
+    color: aliceblue; 
+    font-weight: 500; 
+    transition: color 0.3s ease; /* Suaviza el cambio de color */
+}
+.menu ul li a:hover { 
+    color: #CE967B; 
+}
+.informacion { 
+    font-size: 1em; 
+    line-height: 1.8; 
+}
+.informacion p { 
+    margin-bottom: 8px; 
+}
+.informacion a { 
+    color: aliceblue; 
+    text-decoration: underline; 
+    transition: color 0.3s ease; /* Suaviza el cambio de color */
+}
+.informacion a:hover { 
+    color: #CE967B; 
+}
+
+/*=============== Estructura Principal del Main =====================*/
+.container {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 60px 20px;
+}
+.cuerpo {
+    background-color: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(5px); /* Efecto de desenfoque de fondo */
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    width: 100%;
+}
+
+/*================ Productos Section ========================*/
+.productos-section {
+    text-align: center;
+}
+.productos-section h2 {
+    text-transform: uppercase; /* Transforma el texto a mayúsculas */
+    font-size: 2.2em;
+    margin-bottom: 20px;
+    color: #181e6e;
+}
+.productos-section > p {
+    font-style: italic;
+    max-width: 800px;
+    margin: 0 auto 40px auto;
+    font-size: 1.1em;
+}
+.personalizacion-nota {
+    max-width: 800px;
+    margin: 40px auto;
+    background-color: #e9ecef;
+    padding: 25px;
+    border-radius: 10px;
+    border-left: 5px solid #CE967B;
+    text-align: left;
+}
+.personalizacion-nota h3 {
+    margin-bottom: 10px;
+    color: #181e6e;
+}
+.videos-productos {
+    margin: 50px auto;
+}
+.videos-productos video {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15); /* Sombra para dar profundidad */
+}
+.tabla-productos {
+    overflow-x: auto; /* Habilita el desplazamiento horizontal en pantallas pequeñas */
+    margin: 40px 0;
+}
+table {
+    width: 100%;
+    border-collapse: collapse; /* Elimina espacios entre celdas */
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12); /* Sombra para dar profundidad */
+    background-color: white;
+    min-width: 600px; /* Ancho mínimo para que la tabla no se comprima demasiado */
+}
+thead tr {
+    background-color: #181e6e;
+    color: white;
+    text-transform: uppercase;
+    font-size: 0.9em;
+}
+th, td {
+    padding: 18px 20px;
+    border: 1px solid #ddd;
+    text-align: left;
+    vertical-align: middle; /* Alinea el contenido verticalmente al centro */
+}
+/* Filas pares */
+tbody tr:nth-of-type(even) {  
+    background-color: #f9f9f9; 
+}
+td img {
+    width: 120px;
+    height: auto;
+    border-radius: 8px;
+    display: block;
+    margin: auto;
+}
+/*================ Showroom Section ========================*/
+.showroom-section {
+    display: flex;
+    align-items: center;
+    gap: 40px; /* Espacio entre imagen y texto */
+    background-color: #e9ecef; 
+    padding: 40px;
+    border-radius: 15px;
+    margin-top: 60px; /* Espacio superior */
+    flex-wrap: wrap; /* Permite que los elementos se apilen en pantallas pequeñas */
+}
+
+.showroom-image, .showroom-text {
+    flex: 1; /* Hace que ambos elementos compartan el espacio por igual */
+    min-width: 300px; /* Ancho mínimo antes de que se apilen */
+}
+
+.showroom-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    display: block;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.1); /* Sombra para dar profundidad */
+}
+
+.showroom-text {
+    text-align: left;
+}
+
+.showroom-text h3 {
+    font-size: 2em;
+    color: #181e6e;
+    margin-bottom: 15px;
+}
+
+.showroom-text p {
+    font-size: 1.1em;
+    line-height: 1.7;
+    margin-bottom: 30px;
+    font-style: normal; 
+    text-shadow: none; 
+}
+/*============================================================*/
+/*                            CÓDIGO RESPONSIVE               */
+/*============================================================*/
+/* Tablets y pantallas medianas */
+@media (max-width: 992px) { 
+    .site-header { 
+        min-height: auto; 
+    }
+    .header-top { 
+        flex-direction: column; 
+        gap: 20px; /* Espacio entre elementos */
+        padding-bottom: 0; 
+    }
+    .navegacion { 
+        width: 100%; 
+        border-top: 1px solid rgba(255, 255, 255, 0.2); 
+        padding-top: 15px; 
+    }
+    .navegacion ul { 
+        justify-content: center; 
+        flex-wrap: wrap; 
+    }
+    .header-content { 
+        padding: 40px 20px; 
+    }
+    .container { 
+        padding: 40px 15px; 
+    }
+    .cuerpo { 
+        padding: 30px; 
+    }
+}
+
+/* Smartphones y pantallas pequeñas */
+@media (max-width: 767px) { 
+    .header-content h1 { 
+        font-size: 2.2em; 
+    }
+    .header-content p { 
+        font-size: 1em; 
+    }
+    .navegacion { 
+        border-top: none; 
+        padding-top: 0; 
+    }
+    .navegacion ul { 
+        flex-direction: column; 
+        gap: 0; /* Menú en una sola columna */
+    }
+    .navegacion ul li { 
+        width: 100%; 
+    }
+    .navegacion ul li a { 
+        display: block; 
+        padding: 12px 0; 
+        border-bottom: 1px solid rgba(255, 255, 255, 0.2); 
+    }
+    /* Primera opción del menú */
+    .navegacion ul li:first-child a { 
+        border-top: 1px solid rgba(255, 255, 255, 0.2); 
+    }
+    .navegacion a:hover { 
+        background-color: rgba(206, 150, 123, 0.8); 
+        color: white; 
+    }
+    .cuerpo { 
+        padding: 25px 15px; 
+    }
+    .productos-section h2 { 
+        font-size: 1.6em; 
+    }
+    .productos-section > p { 
+        font-size: 1em; 
+    }
+    th, td { 
+        padding: 12px 8px; 
+        font-size: 0.9em; 
+    }
+    td img { 
+        width: 80px; 
+    }
+}

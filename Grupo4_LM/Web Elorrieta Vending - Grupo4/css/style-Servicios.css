@@ -1,0 +1,334 @@
+/*============= Global & Body =================*/
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+body {
+    font-family: 'Poppins', sans-serif;
+    background-image: url(../img/fondo_primera_parte.png); /* Fondo de la página */
+    background-repeat: no-repeat; /* Evita que la imagen de fondo se repita */
+    background-size: cover; /* Asegura que la imagen cubra toda el área visible */
+    background-attachment: fixed; /* Fija la imagen de fondo al hacer scroll */
+    color: #333;
+    min-width: 320px;
+}
+
+/*==================================================*/
+/*           HEADER Y FOOTER UNIFICADOS             */
+/*==================================================*/
+.site-header {
+    background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url(../img/background-header.jpg); /* Imagen de fondo con superposición */
+    background-position: center;
+    background-size: cover;
+    color: aliceblue;
+    min-height: 70vh;
+    display: flex;
+    flex-direction: column;
+}
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 15px 20px;
+}
+.logo img {
+    width: 200px;
+    height: auto;
+}
+.navegacion ul {
+    display: flex;
+    gap: 30px; /* Espacio entre los elementos del menú */
+}
+.navegacion ul li a {
+    color: aliceblue;
+    font-weight: 500;
+    font-size: 1.1em;
+    transition: color 0.3s ease; /* Suaviza el cambio de color */
+}
+.navegacion a:hover {
+    color: #CE967B;
+}
+.header-content {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 90%;
+    max-width: 750px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+.header-content h1 {
+    font-size: 3.5em;
+    text-transform: uppercase; /* Convierte el texto a mayúsculas */
+    margin-bottom: 20px;
+}
+.header-content p {
+    font-size: 1.1em;
+    line-height: 1.6; /* Mejora la legibilidad */
+    text-shadow: none;
+}
+.btn-1 {
+    display: inline-block;
+    padding: 12px 35px;
+    background-color: #CE967B;
+    color: aliceblue;
+    margin-top: 30px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease; /* Suaviza el cambio de color */
+}
+.btn-1:hover {
+    background-color: #ebad8d;
+}
+.site-footer {
+    background-image: linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.85)), url(../img/background_footer.jpg); /* Imagen de fondo con superposición */
+    background-size: cover;
+    padding: 50px 20px;
+    color: aliceblue;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.icones { 
+  display: flex; 
+  gap: 30px; 
+  margin-bottom: 20px; 
+}
+.icones img { 
+  width: 40px; 
+  transition: transform 0.3s ease-out; 
+}
+.icones img:hover { 
+  transform: translateY(-5px); /* Efecto de elevación al pasar el cursor */
+}
+.menu ul { 
+  display: flex; 
+  justify-content: center; 
+  flex-wrap: wrap; 
+  gap: 25px; /* Espacio entre los elementos del menú */
+  margin-bottom: 30px; 
+}
+.menu ul li a { 
+  color: aliceblue; 
+  font-weight: 500; 
+  transition: color 0.3s ease; /* Suaviza el cambio de color */
+}
+.menu ul li a:hover { 
+  color: #CE967B; 
+}
+.informacion { 
+  font-size: 1em; 
+  line-height: 1.8; /* Mejora la legibilidad */
+}
+.informacion p { 
+  margin-bottom: 8px; 
+}
+.informacion a { 
+  color: aliceblue; 
+  text-decoration: underline; 
+  transition: color 0.3s ease; 
+}
+.informacion a:hover { 
+  color: #CE967B; 
+}
+
+/*=============== Estructura Principal del Main =====================*/
+.container {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 60px 20px;
+}
+.cuerpo {
+    background-color: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    width: 100%;
+}
+
+/*================ Sección de Servicios ========================*/
+.servicios-intro {
+    text-align: center;
+    margin-bottom: 50px;
+}
+.servicios-intro h2 {
+    text-transform: uppercase; /* Convierte el texto a mayúsculas */
+    font-size: 2.2em;
+    margin-bottom: 20px;
+    color: #181e6e;
+}
+.servicios-intro > p {
+    font-style: italic;
+    max-width: 800px;
+    margin: 0 auto 40px auto;
+    font-size: 1.1em;
+}
+.nota-destacada {
+    max-width: 800px;
+    margin: 40px auto;
+    background-color: #e9ecef;
+    padding: 25px;
+    border-radius: 10px;
+    border-left: 5px solid #CE967B;
+    text-align: left;
+}
+.nota-destacada h3 {
+    margin-bottom: 10px;
+    color: #181e6e;
+}
+
+.servicios-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2.5em; /* Espacio entre los contenedores */
+}
+.contener {
+    background: url("../img/foto_backgrund_contener_servicio.png") center/cover no-repeat; /* Imagen de fondo */
+    border-radius: 15px;
+    padding: 25px;
+    width: 48%;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Suaviza la transformación y sombra */
+}
+.contener:hover {
+    transform: translateY(-10px); /* Efecto de elevación al pasar el cursor */
+    box-shadow: 0 12px 25px rgba(0,0,0,0.12); /* Sombra más pronunciada */
+}
+.contener img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover; /* Asegura que la imagen cubra el área sin distorsionarse */
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+.contener h3 {
+    background-color: #e9ecef;
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 20px;
+    width: 100%;
+    text-align: center;
+    font-size: 1.3em;
+    color: #181e6e;
+}
+.contener .text {
+    width: 100%;
+    text-align: left;
+    font-size: 1em;
+    line-height: 1.7;
+    background-color: rgba(255, 255, 255, 0.8); /* Fondo semitransparente para legibilidad */
+    padding: 15px;
+    border-radius: 8px;
+}
+.contener .text p { 
+  margin-bottom: 12px; 
+}
+.contener .text p strong { 
+  color: #CE967B; 
+}
+.contener .text ul { 
+  list-style: none; /* Elimina las viñetas predeterminadas */
+  padding-left: 0; 
+}
+.contener .text li { 
+  padding-left: 1.5em; 
+  position: relative; /* Para posicionar el icono antes del texto */
+  margin-bottom: 8px; 
+}
+.contener .text li::before { 
+  content: '✓'; /* Icono de check antes del texto */
+  color: #181e6e; 
+  font-weight: bold; 
+  position: absolute; /* Posiciona el icono */
+  left: 0; 
+}
+
+/*============================================================*/
+/*                      INICIO DEL CÓDIGO RESPONSIVE          */
+/*============================================================*/
+/* Tablets y pantallas medianas */
+@media (max-width: 992px) {
+    .site-header { 
+      min-height: auto; 
+    }
+    .header-top { 
+      flex-direction: column; 
+      gap: 20px; /* Espacio entre elementos */
+      padding-bottom: 0; 
+    }
+    .navegacion { 
+      width: 100%; 
+      border-top: 1px solid rgba(255, 255, 255, 0.2); /* Línea superior para separar el menú */
+      padding-top: 15px; 
+    }
+    .navegacion ul { 
+      justify-content: center; 
+      flex-wrap: wrap; 
+    }
+    .header-content { 
+      padding: 40px 20px; 
+    }
+    .container { 
+      padding: 40px 15px; 
+    }
+    .cuerpo { 
+      padding: 30px; 
+    }
+    .contener { 
+      width: 100%; 
+      max-width: 500px; 
+    }
+}
+/* Smartphones y pantallas pequeñas */
+@media (max-width: 767px) {
+    .header-content h1 { 
+      font-size: 2.2em; 
+    }
+    .header-content p { 
+      font-size: 1em; 
+    }
+    .navegacion { 
+      border-top: none; 
+      padding-top: 0; 
+    }
+    .navegacion ul { 
+      flex-direction: column; 
+      gap: 0; 
+    }
+    .navegacion ul li { 
+      width: 100%; 
+    }
+    .navegacion ul li a { 
+      display: block; 
+      padding: 12px 0; 
+      border-bottom: 1px solid rgba(255, 255, 255, 0.2); /* Línea inferior para separar los elementos */
+    }
+    .navegacion ul li:first-child a { 
+      border-top: 1px solid rgba(255, 255, 255, 0.2); /* Línea superior para el primer elemento */
+    }
+    .navegacion a:hover { 
+      background-color: rgba(206, 150, 123, 0.8); 
+      color: white; 
+    }
+    .cuerpo { 
+      padding: 25px 15px; 
+    }
+    .servicios-intro h2 { 
+      font-size: 1.6em; 
+    }
+}
